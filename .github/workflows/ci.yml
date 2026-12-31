@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   ci:
-    uses: SPHTech-Platform/reusable-workflows/.github/workflows/terraform.yaml@main
+    uses: SPHTech-Platform/reusable-workflows/.github/workflows/terraform.yaml@v2
     with:
       upload_sarif: false
       checkov_skip_check: CKV_TF_1,CKV_AWS_338,CKV_AWS_382,CKV_AWS_333
